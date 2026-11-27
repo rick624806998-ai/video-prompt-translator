@@ -1,0 +1,3 @@
+interface:
+  display_name: "视频提示词跨模型转换"
+  short_description: "按目标视频模型转换提示词，保留原稿的分镜、台词和素材用途"
